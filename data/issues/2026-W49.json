@@ -1,0 +1,94 @@
+{
+  "issue_number": 50,
+  "week_id": "2026-W49",
+  "date_label": "Monday, November 30, 2026",
+  "date_range": "Nov 23 – Nov 30, 2026",
+  "is_current": true,
+  "threat_level": "Elevated",
+  "headline": "Password Manager Hacks and WordPress Plugin Exploits Target Small Businesses",
+  "executive_brief": "This week's cyber threat environment saw active attacks against small business website plugins and cloud services, alongside hijacked desktop software installers. We filtered out 19 enterprise-focused advisories covering industrial power grids, enterprise routers, and large corporate breaches.",
+  "priority_action": "Immediately update the WP Rocket plugin on your WordPress site and review active sessions if you use pCloud services.",
+  "stats": {
+    "raw_articles_scanned": 23,
+    "enterprise_noise_filtered": 19,
+    "micro_business_stories": 4,
+    "estimated_read_time": "1 min"
+  },
+  "filtered_noise_examples": [
+    "Industrial control system vulnerabilities in Danfoss AK-SM refrigeration controllers",
+    "Schneider Electric EcoStruxure power management software memory flaws",
+    "HPE Juniper Session Smart Conductor command injection vulnerabilities"
+  ],
+  "items": [
+    {
+      "id": "2026-w49-1",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Password Managers",
+      "severity": "High",
+      "time_to_fix": "3 mins",
+      "title": "pCloud Password Manager Suffers Security Incident",
+      "summary": "The cloud storage service provider pCloud has confirmed a security breach targeting its pCloud Pass password management platform after users reported suspicious login alerts. If your business relies on this service to store corporate passwords, unauthorized attackers may have gained access to your saved credentials. Reviewing your active sessions and changing your master password immediately secures your account from ongoing unauthorized access.",
+      "action_step": "Log into your pCloud account settings, log out of all unrecognized active sessions, and update your master password.",
+      "affected_tools": [
+        "pCloud Pass",
+        "pCloud"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "published_at": "2026-11-27"
+    },
+    {
+      "id": "2026-w49-2",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Website Security",
+      "severity": "Critical",
+      "time_to_fix": "2 mins",
+      "title": "Critical Flaw Discovered in Popular WordPress Speed Plugin WP Rocket",
+      "summary": "Hackers are actively exploiting a critical security flaw in the WP Rocket caching plugin used by thousands of small business websites. This flaw allows cybercriminals to run malicious code on your web server and hijack your website. Installing the latest update right now blocks attackers from taking control of your online store or company site.",
+      "action_step": "Log into your WordPress admin dashboard and update the WP Rocket plugin to the latest version immediately.",
+      "affected_tools": [
+        "WordPress",
+        "WP Rocket"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "2026-w49-3",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Software & App Security",
+      "severity": "High",
+      "time_to_fix": "5 mins",
+      "title": "Compromised Downloads of Popular Free Windows Utilities Deliver Malware",
+      "summary": "Official download sites for two popular free Windows desktop utilities, Q-Dir and DesktopOK, were hacked to distribute hidden remote access malware. If anyone on your small team downloaded these utility apps recently, attackers could have silent remote access to your computer. Removing the compromised programs and running a quick security scan protects your business devices from hidden spyware.",
+      "action_step": "Check your team's Windows computers for Q-Dir or DesktopOK, uninstall them if downloaded recently, and run an antivirus scan.",
+      "affected_tools": [
+        "Windows",
+        "Q-Dir",
+        "DesktopOK"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "published_at": "2026-11-28"
+    },
+    {
+      "id": "2026-w49-4",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Domain & Web Hosting",
+      "severity": "Medium",
+      "time_to_fix": "3 mins",
+      "title": "Domain Registrar easyDNS Discloses Customer Data Breach",
+      "summary": "Domain registration provider easyDNS announced that attackers breached its systems and accessed customer contact details along with internal account keys. If your business registers website domains through easyDNS, your account details and business contact information may have been exposed. Changing your login credentials and verifying two-factor authentication keeps your web domain configuration secure.",
+      "action_step": "Sign into your easyDNS management portal, update your account password, and confirm two-factor authentication is active.",
+      "affected_tools": [
+        "easyDNS",
+        "Domain Names"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "published_at": "2026-11-30"
+    }
+  ],
+  "generated_by_model": "gemini-3.6-flash"
+}
