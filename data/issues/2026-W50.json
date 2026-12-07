@@ -1,0 +1,114 @@
+{
+  "issue_number": 51,
+  "week_id": "2026-W50",
+  "date_label": "Monday, December 7, 2026",
+  "date_range": "Nov 30 – Dec 7, 2026",
+  "is_current": true,
+  "threat_level": "High",
+  "headline": "Urgent TeamViewer Fix, Fake Windows Downloads, and Massive Email Leaks",
+  "executive_brief": "This week brings an urgent security update for TeamViewer remote access alongside fresh waves of fake Windows downloads and massive email leaks that fuel inbox scams. We filtered out 18 enterprise, hospital, and industrial alerts—including data center server flaws and factory controller bugs—so your small team can focus strictly on what protects your daily operations.",
+  "priority_action": "Update TeamViewer on every office computer immediately, or uninstall it if you no longer need it for remote support, to block remote takeover attacks.",
+  "stats": {
+    "raw_articles_scanned": 23,
+    "enterprise_noise_filtered": 18,
+    "micro_business_stories": 5,
+    "estimated_read_time": "2 min"
+  },
+  "filtered_noise_examples": [
+    "Industrial factory controller flaws in WAGO OS Linux systems",
+    "Enterprise server and cloud API bugs in Microsoft Exchange Server and Azure",
+    "Hospital medical imaging server flaws and HashiCorp software publishing key breaches"
+  ],
+  "items": [
+    {
+      "id": "2026-w50-1",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Remote Access Software",
+      "severity": "Critical",
+      "time_to_fix": "3 mins",
+      "title": "Urgent TeamViewer Update Needed to Block Remote Computer Takeovers",
+      "summary": "TeamViewer just released an emergency security update for a severe flaw that lets strangers run commands on computers from afar. Because many small shops, accountants, and contractors leave TeamViewer installed for tech support or working from home, an unpatched computer could give criminals direct access to your files and banking sessions. Installing the latest update right away closes this digital backdoor before anyone can use it.",
+      "action_step": "Open TeamViewer on every office computer, click Check for New Version in the Help menu, and install the update immediately.",
+      "affected_tools": [
+        "TeamViewer",
+        "Windows",
+        "macOS"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "2026-w50-2",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Malware & Fake Downloads",
+      "severity": "High",
+      "time_to_fix": "5 mins",
+      "title": "Criminals Plant Fake Windows Software Downloads to Steal Browser Passwords",
+      "summary": "Scammers are filling popular software-sharing pages with hundreds of fake downloads disguised as everyday Windows programs and quick-fix prompts. If someone on your team downloads one of these lookalike tools, hidden software quietly copies all the passwords and logins saved in your web browser. Sticking strictly to official vendor websites and using a dedicated password manager keeps your business accounts safe even if a bad link pops up in search results.",
+      "action_step": "Remind your team never to copy and paste troubleshooting commands from pop-up windows and only download software directly from the official maker's website.",
+      "affected_tools": [
+        "Windows 10/11",
+        "Web Browsers",
+        "Saved Passwords"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "2026-w50-3",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Email & Phishing",
+      "severity": "Medium",
+      "time_to_fix": "5 mins",
+      "title": "Massive DoorDash Email Leak Means More Targeted Phishing in Your Inbox",
+      "summary": "A staggering 274 million email addresses tied to last week's DoorDash breach have now surfaced online. If you or your staff ever used a work email to order lunch, expect a spike in convincing scam emails pretending to be delivery receipts, password resets, or vendor invoices. Turning on two-step verification and never reusing your DoorDash password on work accounts stops scammers from turning a leaked email into a business break-in.",
+      "action_step": "Change your DoorDash password if you reused it anywhere else, and watch closely for fake delivery or invoice emails this month.",
+      "affected_tools": [
+        "Work Email",
+        "DoorDash",
+        "Google Workspace / Microsoft 365"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "2026-w50-4",
+      "source_id": "krebs",
+      "source_name": "Krebs on Security",
+      "category": "Identity & Fraud Protection",
+      "severity": "Medium",
+      "time_to_fix": "5 mins",
+      "title": "Over 153 Million Driver's Licenses Exposed in ID Scanner Breach",
+      "summary": "Lawmakers are investigating major ID-scanning companies after a breach at IDScan.net exposed digital copies of more than 153 million driver's licenses across the U.S. and Canada. With so many real ID photos floating around, fraudsters have everything they need to open fake accounts or try impersonating business owners over the phone with banks and suppliers.",
+      "action_step": "Tell your team never to approve wire transfers or bank account changes based solely on a scanned ID or email—always confirm using a known phone number.",
+      "affected_tools": [
+        "Business Banking",
+        "Customer Verification",
+        "Personal Credit"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "2026-w50-5",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Extortion & Scam Emails",
+      "severity": "Medium",
+      "time_to_fix": "2 mins",
+      "title": "Hackers Emailing Liberty Mutual Customers Directly After Vendor Breach",
+      "summary": "Liberty Mutual is investigating a breach at one of its outside partners after criminals began emailing policyholders directly claiming to have stolen their personal information. Small businesses with commercial or personal policies through Liberty Mutual could receive threatening extortion messages or fake claim-update links designed to steal logins. Never reply to ransom demands or click links inside unexpected emails—log in directly through the insurer's official website if you want to check your account.",
+      "action_step": "Warn your team to delete any alarming emails claiming your insurance data was leaked and verify any policy notices by logging into Liberty Mutual directly.",
+      "affected_tools": [
+        "Work Email",
+        "Business Insurance Accounts"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "published_at": "2026-12-06"
+    }
+  ],
+  "generated_by_model": "gemini-4-hydrogen"
+}
