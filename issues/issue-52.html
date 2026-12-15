@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="apple-touch-icon" href="../favicon.png" />
+  <link rel="canonical" href="https://cybersec.gaga.com/issues/issue-52.html" />
+  <title>Issue #52: WordPress Plugin Hijacked, Microsoft 365 Brand Spoofing, and Urgent Windows Security Patches | Gaga Security Intel</title>
+  <meta name="description" content="This week brings elevated risks targeting small-office essentials, including a compromised WordPress plugin feed, sophisticated Microsoft 365 invoice scams, and a massive batch of Windows security fixes. We analyzed 38 cybersecurity bulletins and filtered out 33 enterprise-only alerts—such as industrial factory controllers and data center switches—to deliver the 5 updates that directly protect your business." />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9612351412237829" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#050811',
+              900: '#090E1A',
+              800: '#0F172A',
+              700: '#1E293B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #050811;
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(16, 185, 129, 0.10), transparent 38%),
+        radial-gradient(circle at 85% 8%, rgba(6, 182, 212, 0.09), transparent 35%),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.35) 1px, transparent 1px),
+        linear-gradient(to right, rgba(15, 23, 42, 0.35) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+    .action-checked {
+      border-color: rgba(16, 185, 129, 0.5) !important;
+      background-color: rgba(6, 78, 59, 0.22) !important;
+    }
+  </style>
+</head>
+<body class="text-slate-100 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 min-h-screen flex flex-col">
+
+  <!-- Global Navigation -->
+  <div class="border-b border-slate-800/80 bg-obsidian-950/95 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <a href="../index.html" class="group flex items-center gap-3.5 focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-emerald-500 to-cyan-500 p-[1px] shadow-lg shadow-emerald-500/15">
+          <div class="w-full h-full bg-obsidian-950 rounded-[11px] flex items-center justify-center">
+            <svg class="w-5 h-5 text-emerald-400 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+        </div>
+        <div>
+          <span class="text-lg sm:text-xl font-extrabold tracking-tight text-white">
+            Gaga <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Security Intel</span>
+          </span>
+          <p class="text-xs text-slate-400 font-medium">Issue #52 • Dec 8 – Dec 15, 2026</p>
+        </div>
+      </a>
+
+      <nav aria-label="Issue Navigation" class="flex items-center gap-3">
+        <a href="../index.html" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs sm:text-sm font-medium transition">
+          All Weekly Editions
+        </a>
+        <a href="https://gaga.com" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 font-bold text-xs sm:text-sm shadow-lg shadow-emerald-500/20 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          <span>Return to Home</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="max-w-6xl mx-auto w-full px-4 sm:px-6 py-10 flex-1 space-y-8">
+    <article class="rounded-2xl bg-obsidian-900/95 border border-slate-800 p-6 sm:p-8 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-slate-800">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 font-mono text-xs font-semibold">
+            ISSUE #52 • 2026-W51
+          </span>
+          <span class="font-mono text-xs text-slate-300 bg-slate-800/90 border border-slate-700 px-2.5 py-1 rounded-md">
+            Tuesday, December 15, 2026 (Dec 8 – Dec 15, 2026)
+          </span>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono">
+          THREAT LEVEL: <strong class="uppercase">Elevated</strong>
+        </span>
+      </div>
+
+      <div class="space-y-3">
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-white leading-tight">WordPress Plugin Hijacked, Microsoft 365 Brand Spoofing, and Urgent Windows Security Patches</h1>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">This week brings elevated risks targeting small-office essentials, including a compromised WordPress plugin feed, sophisticated Microsoft 365 invoice scams, and a massive batch of Windows security fixes. We analyzed 38 cybersecurity bulletins and filtered out 33 enterprise-only alerts—such as industrial factory controllers and data center switches—to deliver the 5 updates that directly protect your business.</p>
+      </div>
+
+      <div class="p-4 rounded-xl bg-emerald-950/40 border border-emerald-500/35">
+        <div class="text-xs font-mono uppercase tracking-wider text-emerald-300 font-semibold">
+          #1 Priority 5-Minute Team Action (Week #52)
+        </div>
+        <p class="text-sm text-slate-100 mt-1 font-medium">Run Windows Update on all office computers and update your WordPress plugins immediately to block active website tampering and system compromise.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
+        
+        <section class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-mono font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">BleepingComputer</span>
+                
+                <span class="text-xs text-slate-400 font-medium">Website Security</span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400">Critical • ⏱ 3 mins</span>
+            </div>
+
+            <h2 class="text-lg font-bold text-white leading-snug">Popular WordPress Plugin 'Popup Maker' Tampered to Inject Malicious Code</h2>
+            <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">Hackers compromised the internal notification system of the widely used Popup Maker plugin to quietly slip malicious code onto WordPress websites. If your business site uses this tool for promotional banners or email signups, visitors could be redirected to scam sites or customer information could be stolen. Updating the plugin to the latest version inside your WordPress admin dashboard cleans out the tampered code immediately.</p>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-800/90 space-y-3">
+            <label for="check-2026-w51-1" class="action-box flex items-start gap-3 p-3 rounded-lg bg-obsidian-950/90 border border-slate-800 hover:border-emerald-500/40 cursor-pointer transition">
+              <input id="check-2026-w51-1" type="checkbox" data-action-id="2026-w51-1" class="action-checkbox mt-0.5 h-4 w-4 rounded border-slate-600 bg-slate-900 text-emerald-500 cursor-pointer" />
+              <span class="text-xs sm:text-sm text-slate-200 leading-snug">
+                <strong class="text-emerald-400 font-mono uppercase text-[11px] block mb-0.5">1-Step Action for Your Team:</strong>
+                Log into your WordPress admin dashboard, navigate to the Plugins section, and immediately click Update on Popup Maker.
+              </span>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs font-mono">
+              <span class="text-slate-400">WordPress, Popup Maker Plugin</span>
+              <a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-medium">
+                Source Advisory ↗
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <section class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-mono font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">BleepingComputer</span>
+                
+                <span class="text-xs text-slate-400 font-medium">Email & Phishing</span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400">High • ⏱ 2 mins</span>
+            </div>
+
+            <h2 class="text-lg font-bold text-white leading-snug">Microsoft 365 Flaw Allowed Phishing Emails from Over 100 Trusted Brands</h2>
+            <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">Attackers exploited a flaw in Microsoft 365 to blast out millions of phishing emails that falsely appeared as verified messages from major brands and payment services. Because these fake messages slipped past standard junk mail filters, small teams face a high risk of mistaking fraudulent invoices for legitimate billing requests. Educating your team to verify unexpected payment or banking changes over the phone prevents costly wire transfer fraud before money leaves your account.</p>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-800/90 space-y-3">
+            <label for="check-2026-w51-2" class="action-box flex items-start gap-3 p-3 rounded-lg bg-obsidian-950/90 border border-slate-800 hover:border-emerald-500/40 cursor-pointer transition">
+              <input id="check-2026-w51-2" type="checkbox" data-action-id="2026-w51-2" class="action-checkbox mt-0.5 h-4 w-4 rounded border-slate-600 bg-slate-900 text-emerald-500 cursor-pointer" />
+              <span class="text-xs sm:text-sm text-slate-200 leading-snug">
+                <strong class="text-emerald-400 font-mono uppercase text-[11px] block mb-0.5">1-Step Action for Your Team:</strong>
+                Establish a mandatory rule that any change in vendor payment details or wire transfer requests must be verified via a known phone number before sending money.
+              </span>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs font-mono">
+              <span class="text-slate-400">Microsoft 365, Outlook, Email</span>
+              <a href="https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-medium">
+                Source Advisory ↗
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <section class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-mono font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">Krebs on Security</span>
+                
+                <span class="text-xs text-slate-400 font-medium">Operating System</span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400">Critical • ⏱ 5 mins</span>
+            </div>
+
+            <h2 class="text-lg font-bold text-white leading-snug">Massive Windows Security Update Plugs Over 1,300 System Flaws</h2>
+            <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">Microsoft has released a massive round of critical updates to fix security weaknesses that attackers are actively using to break into computers. Without these patches, everyday laptops and desktop PCs used for customer billing and file storage remain vulnerable to remote hijacking. Taking five minutes to run Windows Update and restart your PC ensures your computers stay shielded from known attack methods.</p>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-800/90 space-y-3">
+            <label for="check-2026-w51-3" class="action-box flex items-start gap-3 p-3 rounded-lg bg-obsidian-950/90 border border-slate-800 hover:border-emerald-500/40 cursor-pointer transition">
+              <input id="check-2026-w51-3" type="checkbox" data-action-id="2026-w51-3" class="action-checkbox mt-0.5 h-4 w-4 rounded border-slate-600 bg-slate-900 text-emerald-500 cursor-pointer" />
+              <span class="text-xs sm:text-sm text-slate-200 leading-snug">
+                <strong class="text-emerald-400 font-mono uppercase text-[11px] block mb-0.5">1-Step Action for Your Team:</strong>
+                Open your Windows Settings, select Windows Update, click Check for updates, and restart your computer when prompted.
+              </span>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs font-mono">
+              <span class="text-slate-400">Windows 10, Windows 11, Microsoft Office</span>
+              <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-medium">
+                Source Advisory ↗
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <section class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-mono font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">BleepingComputer</span>
+                
+                <span class="text-xs text-slate-400 font-medium">Software & Apps</span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400">High • ⏱ 5 mins</span>
+            </div>
+
+            <h2 class="text-lg font-bold text-white leading-snug">Mailbird Desktop Email Client Installer Tampered with Hidden Malware</h2>
+            <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">Hackers infiltrated the official download channels for the Mailbird desktop email client and bundled a malicious backdoor into recent installation files. Any business owner or employee who recently downloaded or reinstalled the software on Windows may have inadvertently given intruders access to company files and saved emails. Installing the clean update from the vendor and running a standard security scan eliminates the threat.</p>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-800/90 space-y-3">
+            <label for="check-2026-w51-4" class="action-box flex items-start gap-3 p-3 rounded-lg bg-obsidian-950/90 border border-slate-800 hover:border-emerald-500/40 cursor-pointer transition">
+              <input id="check-2026-w51-4" type="checkbox" data-action-id="2026-w51-4" class="action-checkbox mt-0.5 h-4 w-4 rounded border-slate-600 bg-slate-900 text-emerald-500 cursor-pointer" />
+              <span class="text-xs sm:text-sm text-slate-200 leading-snug">
+                <strong class="text-emerald-400 font-mono uppercase text-[11px] block mb-0.5">1-Step Action for Your Team:</strong>
+                If you installed Mailbird recently, check the app for the latest verified clean update and run a full system scan with Windows Defender.
+              </span>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs font-mono">
+              <span class="text-slate-400">Mailbird Email Client, Windows PC</span>
+              <a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-medium">
+                Source Advisory ↗
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <section class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-mono font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">CISA</span>
+                
+                <span class="text-xs text-slate-400 font-medium">Mobile & Messaging</span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400">High • ⏱ 2 mins</span>
+            </div>
+
+            <h2 class="text-lg font-bold text-white leading-snug">Cybersecurity Officials Warn of Actively Targeted WhatsApp Flaw</h2>
+            <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">Federal authorities have confirmed that cyber attackers are actively exploiting a newly uncovered security flaw in the WhatsApp messaging application. Small businesses that rely on WhatsApp for client messaging, quote approvals, or mobile receipts are exposed to unauthorized device tampering if the app remains unpatched. Updating the WhatsApp application on both your phone and desktop computers closes this vulnerability instantly.</p>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-800/90 space-y-3">
+            <label for="check-2026-w51-5" class="action-box flex items-start gap-3 p-3 rounded-lg bg-obsidian-950/90 border border-slate-800 hover:border-emerald-500/40 cursor-pointer transition">
+              <input id="check-2026-w51-5" type="checkbox" data-action-id="2026-w51-5" class="action-checkbox mt-0.5 h-4 w-4 rounded border-slate-600 bg-slate-900 text-emerald-500 cursor-pointer" />
+              <span class="text-xs sm:text-sm text-slate-200 leading-snug">
+                <strong class="text-emerald-400 font-mono uppercase text-[11px] block mb-0.5">1-Step Action for Your Team:</strong>
+                Open the App Store or Google Play Store on your mobile devices and check for any pending WhatsApp updates.
+              </span>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs font-mono">
+              <span class="text-slate-400">WhatsApp, iOS, Android, Windows Desktop App</span>
+              <a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-medium">
+                Source Advisory ↗
+              </a>
+            </div>
+          </div>
+        </section>
+        
+      </div>
+    </article>
+
+    <!-- Previous / Next Issue Navigation -->
+    <nav aria-label="Adjacent Editions" class="flex flex-wrap items-center justify-between gap-4">
+      <div>
+        
+        <a href="issue-51.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-sm text-slate-200 transition">
+          ← Issue #51 (Nov 30 – Dec 7, 2026)
+        </a>
+        
+      </div>
+      <div>
+        
+      </div>
+    </nav>
+  </main>
+
+  <footer class="border-t border-slate-800/90 bg-obsidian-950 py-8 text-xs text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>© 2026 <a href="https://gaga.com" class="text-slate-300 hover:text-emerald-400 font-semibold">Gaga.com</a> • Gaga Security Intel</div>
+      <div class="flex items-center gap-4">
+        <a href="../index.html" class="hover:text-emerald-400">All Issues</a>
+        <span>•</span>
+        <a href="https://gaga.com" class="hover:text-emerald-400">Return to GAGA.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'smallteam_shield_checked_actions_v1';
+      let checkedState = {};
+      try { checkedState = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+      document.querySelectorAll('.action-checkbox').forEach((cb) => {
+        const id = cb.getAttribute('data-action-id');
+        cb.checked = Boolean(checkedState[id]);
+        cb.closest('.action-box')?.classList.toggle('action-checked', cb.checked);
+        cb.addEventListener('change', (e) => {
+          if (e.target.checked) checkedState[id] = true; else delete checkedState[id];
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedState)); } catch (err) {}
+          cb.closest('.action-box')?.classList.toggle('action-checked', e.target.checked);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

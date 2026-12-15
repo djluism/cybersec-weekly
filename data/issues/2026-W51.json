@@ -1,0 +1,114 @@
+{
+  "issue_number": 52,
+  "week_id": "2026-W51",
+  "date_label": "Tuesday, December 15, 2026",
+  "date_range": "Dec 8 – Dec 15, 2026",
+  "is_current": true,
+  "threat_level": "Elevated",
+  "headline": "WordPress Plugin Hijacked, Microsoft 365 Brand Spoofing, and Urgent Windows Security Patches",
+  "executive_brief": "This week brings elevated risks targeting small-office essentials, including a compromised WordPress plugin feed, sophisticated Microsoft 365 invoice scams, and a massive batch of Windows security fixes. We analyzed 38 cybersecurity bulletins and filtered out 33 enterprise-only alerts—such as industrial factory controllers and data center switches—to deliver the 5 updates that directly protect your business.",
+  "priority_action": "Run Windows Update on all office computers and update your WordPress plugins immediately to block active website tampering and system compromise.",
+  "stats": {
+    "raw_articles_scanned": 38,
+    "enterprise_noise_filtered": 33,
+    "micro_business_stories": 5,
+    "estimated_read_time": "2 min"
+  },
+  "filtered_noise_examples": [
+    "Siemens and Schneider Electric industrial factory controller and power grid updates",
+    "Sunhillo Sureline aviation and transportation command injection flaws",
+    "F5 BIG-IP and JetBrains TeamCity data center authorization bypass vulnerabilities"
+  ],
+  "items": [
+    {
+      "id": "2026-w51-1",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Website Security",
+      "severity": "Critical",
+      "time_to_fix": "3 mins",
+      "title": "Popular WordPress Plugin 'Popup Maker' Tampered to Inject Malicious Code",
+      "summary": "Hackers compromised the internal notification system of the widely used Popup Maker plugin to quietly slip malicious code onto WordPress websites. If your business site uses this tool for promotional banners or email signups, visitors could be redirected to scam sites or customer information could be stolen. Updating the plugin to the latest version inside your WordPress admin dashboard cleans out the tampered code immediately.",
+      "action_step": "Log into your WordPress admin dashboard, navigate to the Plugins section, and immediately click Update on Popup Maker.",
+      "affected_tools": [
+        "WordPress",
+        "Popup Maker Plugin"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "published_at": "2026-12-14"
+    },
+    {
+      "id": "2026-w51-2",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Email & Phishing",
+      "severity": "High",
+      "time_to_fix": "2 mins",
+      "title": "Microsoft 365 Flaw Allowed Phishing Emails from Over 100 Trusted Brands",
+      "summary": "Attackers exploited a flaw in Microsoft 365 to blast out millions of phishing emails that falsely appeared as verified messages from major brands and payment services. Because these fake messages slipped past standard junk mail filters, small teams face a high risk of mistaking fraudulent invoices for legitimate billing requests. Educating your team to verify unexpected payment or banking changes over the phone prevents costly wire transfer fraud before money leaves your account.",
+      "action_step": "Establish a mandatory rule that any change in vendor payment details or wire transfer requests must be verified via a known phone number before sending money.",
+      "affected_tools": [
+        "Microsoft 365",
+        "Outlook",
+        "Email"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "published_at": "2026-12-14"
+    },
+    {
+      "id": "2026-w51-3",
+      "source_id": "krebs",
+      "source_name": "Krebs on Security",
+      "category": "Operating System",
+      "severity": "Critical",
+      "time_to_fix": "5 mins",
+      "title": "Massive Windows Security Update Plugs Over 1,300 System Flaws",
+      "summary": "Microsoft has released a massive round of critical updates to fix security weaknesses that attackers are actively using to break into computers. Without these patches, everyday laptops and desktop PCs used for customer billing and file storage remain vulnerable to remote hijacking. Taking five minutes to run Windows Update and restart your PC ensures your computers stay shielded from known attack methods.",
+      "action_step": "Open your Windows Settings, select Windows Update, click Check for updates, and restart your computer when prompted.",
+      "affected_tools": [
+        "Windows 10",
+        "Windows 11",
+        "Microsoft Office"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "2026-w51-4",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Software & Apps",
+      "severity": "High",
+      "time_to_fix": "5 mins",
+      "title": "Mailbird Desktop Email Client Installer Tampered with Hidden Malware",
+      "summary": "Hackers infiltrated the official download channels for the Mailbird desktop email client and bundled a malicious backdoor into recent installation files. Any business owner or employee who recently downloaded or reinstalled the software on Windows may have inadvertently given intruders access to company files and saved emails. Installing the clean update from the vendor and running a standard security scan eliminates the threat.",
+      "action_step": "If you installed Mailbird recently, check the app for the latest verified clean update and run a full system scan with Windows Defender.",
+      "affected_tools": [
+        "Mailbird Email Client",
+        "Windows PC"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "published_at": "2026-12-14"
+    },
+    {
+      "id": "2026-w51-5",
+      "source_id": "cisa",
+      "source_name": "CISA",
+      "category": "Mobile & Messaging",
+      "severity": "High",
+      "time_to_fix": "2 mins",
+      "title": "Cybersecurity Officials Warn of Actively Targeted WhatsApp Flaw",
+      "summary": "Federal authorities have confirmed that cyber attackers are actively exploiting a newly uncovered security flaw in the WhatsApp messaging application. Small businesses that rely on WhatsApp for client messaging, quote approvals, or mobile receipts are exposed to unauthorized device tampering if the app remains unpatched. Updating the WhatsApp application on both your phone and desktop computers closes this vulnerability instantly.",
+      "action_step": "Open the App Store or Google Play Store on your mobile devices and check for any pending WhatsApp updates.",
+      "affected_tools": [
+        "WhatsApp",
+        "iOS",
+        "Android",
+        "Windows Desktop App"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "published_at": "2026-12-09"
+    }
+  ],
+  "generated_by_model": "gemini-3.8-flash"
+}
