@@ -1,0 +1,115 @@
+{
+  "issue_number": 53,
+  "week_id": "2026-W52",
+  "date_label": "Monday, December 21, 2026",
+  "date_range": "Dec 14 – Dec 21, 2026",
+  "is_current": true,
+  "threat_level": "Elevated",
+  "headline": "Password Manager Phishing Surges, FreshBooks Faces Outage, and 1Password Extension Security Risk",
+  "executive_brief": "This week, cybercriminals ramped up targeted phishing scams against password manager vaults and planted malicious copy-paste scripts into popular AI tool discussion boards. We reviewed 41 incoming security bulletins and eliminated 36 enterprise-only notices covering industrial power grids, enterprise hypervisors, and manufacturing hardware.",
+  "priority_action": "Update your 1Password browser extension immediately and remind your staff never to enter master vault passwords from an unprompted email or text message link.",
+  "stats": {
+    "raw_articles_scanned": 41,
+    "enterprise_noise_filtered": 36,
+    "micro_business_stories": 5,
+    "estimated_read_time": "2 min"
+  },
+  "filtered_noise_examples": [
+    "Siemens SIMATIC programmable logic controllers and factory web server vulnerabilities",
+    "Broadcom VMware vCenter enterprise hypervisor authentication bypass notices",
+    "Schneider Electric PowerLogic digital protection engineering suite security flaws"
+  ],
+  "items": [
+    {
+      "id": "2026-w52-1",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Password Managers & Phishing",
+      "severity": "High",
+      "time_to_fix": "2 mins",
+      "title": "Scammers Send Fake LastPass Security Alerts to Steal Master Passwords",
+      "summary": "Attackers are blasting fraudulent security warnings pretending to come from LastPass to trick account holders into giving up their master passwords and two-factor codes. If an employee clicks the link and enters their credentials, attackers gain the master keys to unlock every stored business login and client account. Legitimate password managers will never ask you to verify your master password via an urgent email link.",
+      "action_step": "Never click security alert links in emails; open your password manager directly from your browser toolbar or official bookmark to check account health.",
+      "affected_tools": [
+        "LastPass",
+        "Email"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "2026-w52-2",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Browser Security",
+      "severity": "High",
+      "time_to_fix": "3 mins",
+      "title": "1Password Browser Extension Flaw Can Expose Saved Cards and Emails",
+      "summary": "Security researchers revealed a flaw where malicious websites could quietly read autofill data like email addresses and payment card details from unlocked 1Password browser extensions. For a small business handling client transactions or confidential accounts, this could leak billing details simply by visiting an infected webpage. Updating the extension to the latest patched version permanently blocks websites from eavesdropping on your unlocked vault.",
+      "action_step": "Open your web browser's extension settings and make sure 1Password is updated to the latest available version.",
+      "affected_tools": [
+        "1Password",
+        "Google Chrome",
+        "Brave",
+        "Microsoft Edge"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "published_at": "2026-12-18"
+    },
+    {
+      "id": "2026-w52-3",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Cloud Invoicing & Bookkeeping",
+      "severity": "Medium",
+      "time_to_fix": "Awareness",
+      "title": "FreshBooks Shuts Down Systems for Over 24 Hours Following Security Threat",
+      "summary": "Popular small-business bookkeeping platform FreshBooks took its servers offline for more than a full day after identifying a potential security intrusion. This outage left thousands of independent contractors and small agencies temporarily unable to bill clients, track hours, or review books. Incidents like this highlight the need for small teams to keep offline backups of their recent invoices and client records so operations do not halt when a cloud vendor goes down.",
+      "action_step": "Download a monthly CSV or PDF export of your active client billing and invoice records so you can continue invoicing during vendor outages.",
+      "affected_tools": [
+        "FreshBooks",
+        "Invoicing Software"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "published_at": "2026-12-18"
+    },
+    {
+      "id": "2026-w52-4",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Scams & Software Safety",
+      "severity": "High",
+      "time_to_fix": "Awareness",
+      "title": "Fake Bug Fixes on AI Tool Forums Deliver Computer Hijacking Commands",
+      "summary": "Criminals are posting fake solutions to troubleshooting threads for popular coding tools like OpenAI Codex and Claude Code, urging users to copy and run short system commands. If a business owner or solo creator pastes these commands into their computer terminal, hidden software installs and steals passwords directly from the machine. You should never copy and execute terminal scripts from internet commenters unless you verify exactly what every line of code does.",
+      "action_step": "Instruct anyone managing your website or scripts never to paste terminal commands from online forum comments without verifying the code.",
+      "affected_tools": [
+        "OpenAI Codex",
+        "Claude Code",
+        "Windows PowerShell",
+        "macOS Terminal"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "published_at": "2026-12-19"
+    },
+    {
+      "id": "2026-w52-5",
+      "source_id": "bleeping",
+      "source_name": "BleepingComputer",
+      "category": "Account & Password Hygiene",
+      "severity": "Medium",
+      "time_to_fix": "5 mins",
+      "title": "Stolen Work Passwords Remain Usable by Criminals Months After PC Cleanups",
+      "summary": "New security research shows that login details grabbed by common computer viruses remain circulating on criminal marketplaces long after owners clean the infected device. If a small firm cleans a virus off an office computer but fails to reset the account passwords stored in the browser, intruders can still log in months later. Changing all saved credentials immediately after any device virus warning is critical to locking bad actors out completely.",
+      "action_step": "Whenever an office device is cleaned of a bug or virus, immediately reset passwords for all business email, banking, and cloud platforms.",
+      "affected_tools": [
+        "Web Browsers",
+        "Google Workspace",
+        "Microsoft 365"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "published_at": "2026-12-21"
+    }
+  ],
+  "generated_by_model": "gemini-3.8-flash"
+}
